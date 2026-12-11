@@ -1,0 +1,45 @@
+Package: itemloc
+Title: Item and Category Locations on the Latent Continuum
+Version: 0.1.0
+Authors@R:
+    person("René", "Gempp", email = "rene.gempp@udp.cl",
+           role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-0427-6894"))
+Description: Locates items and score categories on the latent continuum
+    from fitted item response theory and factor-analytic models, without
+    re-estimating them. Parameters are read from models fitted with 'lavaan'
+    and 'mirt', from 'Mplus' output read with 'MplusAutomation', or supplied
+    by the user for cumulative, adjacent-category and continuation-ratio item
+    response models. The package computes response-probability locations, as
+    used in item mapping (Huynh, 1998) <doi:10.3102/10769986023001035>, and
+    the whole-item location indices of Ali, Chang and Anderson (2015)
+    <doi:10.1002/ets2.12065> and of Raykov and Pusic (2023)
+    <doi:10.1177/00131644211072829>, each with a delta-method standard error
+    and confidence interval, and draws the item map.
+License: GPL (>= 3)
+URL: https://github.com/rgempp/itemloc, https://gempp.cl/itemloc/
+BugReports: https://github.com/rgempp/itemloc/issues
+Encoding: UTF-8
+LazyData: true
+Language: en-US
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 3.5.0)
+Imports:
+    ggplot2,
+    graphics,
+    grDevices,
+    stats
+Suggests:
+    EstCRM,
+    knitr,
+    lavaan,
+    mirt,
+    MplusAutomation,
+    psychotools,
+    rmarkdown,
+    TAM,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2

@@ -1,0 +1,407 @@
+Mplus VERSION 9
+MUTHEN & MUTHEN
+12/09/2026  12:46 AM
+
+INPUT INSTRUCTIONS
+
+  TITLE: A fixed variance;
+  DATA: FILE = science.dat;
+  VARIABLE: NAMES = y1-y4; CATEGORICAL = y1-y4;
+  ANALYSIS: ESTIMATOR = WLSMV; PARAMETERIZATION = DELTA;
+  MODEL: f BY y1* y2 y3 y4; f@1;
+  OUTPUT: TECH1 TECH3;
+
+
+
+INPUT READING TERMINATED NORMALLY
+
+
+
+A fixed variance;
+
+SUMMARY OF ANALYSIS
+
+Number of groups                                                 1
+Number of observations                                         392
+
+Number of dependent variables                                    4
+Number of independent variables                                  0
+Number of continuous latent variables                            1
+
+Observed dependent variables
+
+  Binary and ordered categorical (ordinal)
+   Y1          Y2          Y3          Y4
+
+Continuous latent variables
+   F
+
+
+Estimator                                                    WLSMV
+Maximum number of iterations                                  1000
+Convergence criterion                                    0.500D-04
+Maximum number of steepest descent iterations                   20
+Parameterization                                             DELTA
+Link                                                        PROBIT
+
+Input data file(s)
+  science.dat
+
+Input data format  FREE
+
+
+UNIVARIATE PROPORTIONS AND COUNTS FOR CATEGORICAL VARIABLES
+
+    Y1
+      Category 1    0.013            5.000
+      Category 2    0.082           32.000
+      Category 3    0.679          266.000
+      Category 4    0.227           89.000
+    Y2
+      Category 1    0.084           33.000
+      Category 2    0.250           98.000
+      Category 3    0.526          206.000
+      Category 4    0.140           55.000
+    Y3
+      Category 1    0.036           14.000
+      Category 2    0.184           72.000
+      Category 3    0.536          210.000
+      Category 4    0.245           96.000
+    Y4
+      Category 1    0.054           21.000
+      Category 2    0.255          100.000
+      Category 3    0.492          193.000
+      Category 4    0.199           78.000
+
+
+
+THE MODEL ESTIMATION TERMINATED NORMALLY
+
+
+
+MODEL FIT INFORMATION
+
+Number of Free Parameters                       16
+
+Chi-Square Test of Model Fit
+
+          Value                             22.998*
+          Degrees of Freedom                     2
+          P-Value                           0.0000
+
+*   The chi-square value for MLM, MLMV, MLR, ULSMV, WLSM and WLSMV cannot be used
+    for chi-square difference testing in the regular way.  MLM, MLR and WLSM
+    chi-square difference testing is described on the Mplus website.  MLMV, WLSMV,
+    and ULSMV difference testing is done using the DIFFTEST option.
+
+RMSEA (Root Mean Square Error Of Approximation)
+
+          Estimate                           0.164
+          90 Percent C.I.                    0.108  0.227
+          Probability RMSEA <= .05           0.001
+
+CFI/TLI
+
+          CFI                                0.922
+          TLI                                0.767
+
+Chi-Square Test of Model Fit for the Baseline Model
+
+          Value                            276.782
+          Degrees of Freedom                     6
+          P-Value                           0.0000
+
+SRMR (Standardized Root Mean Square Residual)
+
+          Value                              0.041
+
+Optimum Function Value for Weighted Least-Squares Estimator
+
+          Value                     0.20079480D-01
+
+
+
+MODEL RESULTS
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ F        BY
+    Y1                 0.515      0.056      9.130      0.000
+    Y2                 0.526      0.049     10.737      0.000
+    Y3                 0.777      0.047     16.405      0.000
+    Y4                 0.531      0.050     10.523      0.000
+
+ Thresholds
+    Y1$1              -2.234      0.172    -12.977      0.000
+    Y1$2              -1.314      0.088    -14.971      0.000
+    Y1$3               0.749      0.070     10.666      0.000
+    Y2$1              -1.377      0.091    -15.174      0.000
+    Y2$2              -0.428      0.065     -6.544      0.000
+    Y2$3               1.079      0.079     13.711      0.000
+    Y3$1              -1.803      0.119    -15.110      0.000
+    Y3$2              -0.774      0.071    -10.951      0.000
+    Y3$3               0.691      0.069      9.994      0.000
+    Y4$1              -1.611      0.104    -15.435      0.000
+    Y4$2              -0.500      0.066     -7.540      0.000
+    Y4$3               0.845      0.072     11.700      0.000
+
+ Variances
+    F                  1.000      0.000    999.000    999.000
+
+
+QUALITY OF NUMERICAL RESULTS
+
+     Condition Number for the Information Matrix              0.453E-01
+       (ratio of smallest to largest eigenvalue)
+
+
+R-SQUARE
+
+    Observed                   Residual
+    Variable        Estimate   Variance
+
+    Y1                 0.266      0.734
+    Y2                 0.277      0.723
+    Y3                 0.604      0.396
+    Y4                 0.282      0.718
+
+
+TECHNICAL 1 OUTPUT
+
+
+     PARAMETER SPECIFICATION
+
+
+           TAU
+              Y1$1          Y1$2          Y1$3          Y2$1          Y2$2
+              ________      ________      ________      ________      ________
+                  1             2             3             4             5
+
+
+           TAU
+              Y2$3          Y3$1          Y3$2          Y3$3          Y4$1
+              ________      ________      ________      ________      ________
+                  6             7             8             9            10
+
+
+           TAU
+              Y4$2          Y4$3
+              ________      ________
+                 11            12
+
+
+           NU
+              Y1            Y2            Y3            Y4
+              ________      ________      ________      ________
+                  0             0             0             0
+
+
+           LAMBDA
+              F
+              ________
+ Y1                13
+ Y2                14
+ Y3                15
+ Y4                16
+
+
+           ALPHA
+              F
+              ________
+                  0
+
+
+           BETA
+              F
+              ________
+ F                  0
+
+
+           PSI
+              F
+              ________
+ F                  0
+
+
+     STARTING VALUES
+
+
+           TAU
+              Y1$1          Y1$2          Y1$3          Y2$1          Y2$2
+              ________      ________      ________      ________      ________
+               -2.234        -1.314         0.749        -1.377        -0.428
+
+
+           TAU
+              Y2$3          Y3$1          Y3$2          Y3$3          Y4$1
+              ________      ________      ________      ________      ________
+                1.079        -1.803        -0.774         0.691        -1.611
+
+
+           TAU
+              Y4$2          Y4$3
+              ________      ________
+               -0.500         0.845
+
+
+           NU
+              Y1            Y2            Y3            Y4
+              ________      ________      ________      ________
+                0.000         0.000         0.000         0.000
+
+
+           LAMBDA
+              F
+              ________
+ Y1             0.577
+ Y2             0.481
+ Y3             0.646
+ Y4             0.625
+
+
+           ALPHA
+              F
+              ________
+                0.000
+
+
+           BETA
+              F
+              ________
+ F              0.000
+
+
+           PSI
+              F
+              ________
+ F              1.000
+
+
+TECHNICAL 3 OUTPUT
+
+
+           ESTIMATED COVARIANCE MATRIX FOR PARAMETER ESTIMATES
+                  1             2             3             4             5
+              ________      ________      ________      ________      ________
+      1     0.296252D-01
+      2     0.531979D-02  0.770624D-02
+      3     0.744234D-03  0.107810D-02  0.492665D-02
+      4     0.202004D-02  0.221675D-03  0.348285D-03  0.824080D-02
+      5     0.178686D-03  0.280103D-03  0.518543D-03  0.254300D-02  0.428484D-02
+      6    -0.115121D-02 -0.140350D-03  0.130869D-02  0.874992D-03  0.147432D-02
+      7     0.458197D-02  0.181149D-02  0.598662D-03  0.312148D-02  0.121113D-02
+      8     0.194075D-02  0.129331D-02  0.768645D-03  0.139079D-02  0.116492D-02
+      9     0.769956D-03  0.253719D-03  0.104434D-02  0.815119D-03  0.114243D-02
+     10     0.676987D-02  0.249197D-02  0.746597D-03  0.863047D-03  0.489409D-03
+     11     0.137873D-02  0.832670D-03  0.107115D-02  0.216977D-03  0.587166D-03
+     12     0.704472D-03  0.466048D-03  0.118273D-02 -0.367314D-03  0.388626D-03
+     13     0.125504D-02  0.609232D-03 -0.267324D-03 -0.898619D-04 -0.700681D-04
+     14     0.247025D-04 -0.323510D-04 -0.376224D-03  0.906791D-03  0.207041D-03
+     15     0.698921D-03  0.361621D-03 -0.265748D-03 -0.301740D-04 -0.113086D-03
+     16     0.158016D-02  0.453151D-03 -0.238892D-04  0.205061D-03  0.833809D-04
+
+
+           ESTIMATED COVARIANCE MATRIX FOR PARAMETER ESTIMATES
+                  6             7             8             9            10
+              ________      ________      ________      ________      ________
+      6     0.619279D-02
+      7     0.358346D-03  0.142347D-01
+      8     0.796609D-03  0.306232D-02  0.499912D-02
+      9     0.190708D-02  0.903645D-03  0.147517D-02  0.477564D-02
+     10    -0.143553D-04  0.323136D-02  0.108965D-02  0.407249D-03  0.108965D-01
+     11     0.661361D-03  0.394870D-03  0.102863D-02  0.742812D-03  0.246263D-02
+     12     0.126110D-02  0.233197D-03  0.797590D-03  0.155036D-02  0.894271D-03
+     13    -0.343471D-03  0.733137D-03  0.979786D-04 -0.204604D-03  0.416726D-03
+     14    -0.533787D-03  0.129478D-02  0.114167D-03 -0.308228D-03  0.322680D-03
+     15    -0.348899D-03  0.360706D-03  0.366353D-03 -0.389719D-03  0.383543D-03
+     16    -0.868919D-04  0.103830D-02  0.150133D-03 -0.144877D-03  0.872312D-03
+
+
+           ESTIMATED COVARIANCE MATRIX FOR PARAMETER ESTIMATES
+                 11            12            13            14            15
+              ________      ________      ________      ________      ________
+     11     0.439018D-02
+     12     0.159424D-02  0.521966D-02
+     13     0.322716D-03 -0.195372D-03  0.318579D-02
+     14     0.325790D-04 -0.162220D-03  0.234134D-03  0.239914D-02
+     15     0.109280D-03 -0.163056D-03 -0.267198D-03 -0.319604D-03  0.224494D-02
+     16     0.337976D-04 -0.517842D-03  0.496353D-03  0.387168D-03 -0.459802D-03
+
+
+           ESTIMATED COVARIANCE MATRIX FOR PARAMETER ESTIMATES
+                 16
+              ________
+     16     0.254375D-02
+
+
+           ESTIMATED CORRELATION MATRIX FOR PARAMETER ESTIMATES
+                  1             2             3             4             5
+              ________      ________      ________      ________      ________
+      1         1.000
+      2         0.352         1.000
+      3         0.062         0.175         1.000
+      4         0.129         0.028         0.055         1.000
+      5         0.016         0.049         0.113         0.428         1.000
+      6        -0.085        -0.020         0.237         0.122         0.286
+      7         0.223         0.173         0.071         0.288         0.155
+      8         0.159         0.208         0.155         0.217         0.252
+      9         0.065         0.042         0.215         0.130         0.253
+     10         0.377         0.272         0.102         0.091         0.072
+     11         0.121         0.143         0.230         0.036         0.135
+     12         0.057         0.073         0.233        -0.056         0.082
+     13         0.129         0.123        -0.067        -0.018        -0.019
+     14         0.003        -0.008        -0.109         0.204         0.065
+     15         0.086         0.087        -0.080        -0.007        -0.036
+     16         0.182         0.102        -0.007         0.045         0.025
+
+
+           ESTIMATED CORRELATION MATRIX FOR PARAMETER ESTIMATES
+                  6             7             8             9            10
+              ________      ________      ________      ________      ________
+      6         1.000
+      7         0.038         1.000
+      8         0.143         0.363         1.000
+      9         0.351         0.110         0.302         1.000
+     10        -0.002         0.259         0.148         0.056         1.000
+     11         0.127         0.050         0.220         0.162         0.356
+     12         0.222         0.027         0.156         0.311         0.119
+     13        -0.077         0.109         0.025        -0.052         0.071
+     14        -0.138         0.222         0.033        -0.091         0.063
+     15        -0.094         0.064         0.109        -0.119         0.078
+     16        -0.022         0.173         0.042        -0.042         0.166
+
+
+           ESTIMATED CORRELATION MATRIX FOR PARAMETER ESTIMATES
+                 11            12            13            14            15
+              ________      ________      ________      ________      ________
+     11         1.000
+     12         0.333         1.000
+     13         0.086        -0.048         1.000
+     14         0.010        -0.046         0.085         1.000
+     15         0.035        -0.048        -0.100        -0.138         1.000
+     16         0.010        -0.142         0.174         0.157        -0.192
+
+
+           ESTIMATED CORRELATION MATRIX FOR PARAMETER ESTIMATES
+                 16
+              ________
+     16         1.000
+
+
+     Beginning Time:  00:46:14
+        Ending Time:  00:46:14
+       Elapsed Time:  00:00:00
+
+
+
+MUTHEN & MUTHEN
+3463 Stoner Ave.
+Los Angeles, CA  90066
+
+Tel: (310) 391-9971
+Fax: (310) 391-8971
+Web: www.StatModel.com
+Support: Support@StatModel.com
+
+Copyright (c) 1998-2025 Muthen & Muthen

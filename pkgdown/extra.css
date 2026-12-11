@@ -1,0 +1,8 @@
+/* Displayed equations wider than the screen scroll sideways instead of
+   being cut off (phones). */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-top: 0.25em;
+  padding-bottom: 0.25em;
+}

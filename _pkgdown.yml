@@ -1,0 +1,78 @@
+url: https://gempp.cl/itemloc/
+
+template:
+  bootstrap: 5
+  bootswatch: flatly
+  math-rendering: katex
+  bslib:
+    pkgdown-nav-height: 70px
+
+navbar:
+  title: itemloc
+  left:
+    - icon: fa-home fa-lg
+      aria-label: Home
+      href: index.html
+    - text: Reference
+      href: reference/index.html
+    - text: Vignettes
+      menu:
+        - text: Locating items on the latent trait continuum
+          href: articles/itemloc.html
+    - text: News
+      href: news/index.html
+  right:
+    - icon: fa-github fa-lg
+      aria-label: GitHub
+      href: https://github.com/rgempp/itemloc
+
+reference:
+  - title: Item parameters
+    desc: >
+      Read the parameters of a fitted model, or type those estimated
+      elsewhere, into the `itempars` object that the other functions use.
+    contents:
+      - as_itempars
+      - itempars
+      - crm_transform
+
+  - title: Locations
+    desc: >
+      Whole-item locations, category locations and locations at a given
+      response probability, with delta-method standard errors.
+    contents:
+      - item_locations
+      - category_locations
+      - rp_locations
+
+  - title: Comparison and item map
+    desc: >
+      Compare the whole-item indices and draw the items, their categories
+      and the persons along the latent continuum.
+    contents:
+      - compare_locators
+      - item_map
+      - plot-methods
+
+  - title: S3 classes and methods
+    desc: >
+      The `itempars` and `itemloc` objects and the methods that operate on
+      them.
+    contents:
+      - itempars-methods
+      - itemloc-methods
+
+  - title: Datasets
+    desc: >
+      Example data with polytomous and with dichotomous items.
+    contents:
+      - science
+      - lsat7
+
+  - title: Package
+    contents:
+      - itemloc-package
+
+authors:
+  René Gempp:
+    href: https://gempp.cl

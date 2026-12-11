@@ -1,0 +1,16 @@
+citHeader("To cite itemloc in publications, please use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "itemloc: Item and Category Locations on the Latent Continuum",
+  author  = person("René", "Gempp"),
+  year    = "2026",
+  note    = sprintf("R package version %s", meta$Version),
+  url     = "https://gempp.cl/itemloc/"
+)
+
+citFooter(
+  "Please cite also the source of the locations that you report; ",
+  "the references are in the help pages of item_locations(), ",
+  "category_locations() and rp_locations()."
+)
